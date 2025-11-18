@@ -5,11 +5,7 @@ import cors from "cors"
 
 const app=express();
 
-app.use(cors({
-  origin:"*",
-  credentials:true
-}
-))
+app.use(cors());
 
 app.use(express.urlencoded({limit:"16kb",extended:true}))
 app.use(express.static("public"))
